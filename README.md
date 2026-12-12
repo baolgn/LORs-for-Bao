@@ -6,15 +6,14 @@ For Professor Matthew Campisi.
 
 | **School** | **Letter Deadline** | **Status** |
 | --- | --- | --- |
-| University of California, Los Angeles | December 31, 2026 | Not Requested by Program Yet |
-| University of California, Berkeley | January 5, 2027 | Not Requested by Program Yet |
-| Columbia University | January 14, 2027 | Not Requested by Program Yet |
-| Northwestern University | January 14, 2027 | Not Requested by Program Yet |
-| University of Michigan | January 14, 2027 | Not Requested by Program Yet |
-| Carnegie Mellon University | January 14, 2027 | Not Requested by Program Yet |
-| Cornell University | January 14, 2027 | Not Requested by Program Yet |
-| Cornell Tech | January 14, 2027 | Not Requested by Program Yet |
-| University of Pennsylvania | January 14, 2027 | Not Requested by Program Yet |
+| University of California, Berkeley | January 6, 2027 | Not Requested by Program Yet |
+| Columbia University | January 15, 2027 | Not Requested by Program Yet |
+| Northwestern University | January 15, 2027 | Not Requested by Program Yet |
+| University of Michigan | January 15, 2027 | Not Requested by Program Yet |
+| Carnegie Mellon University | January 15, 2027 | Not Requested by Program Yet |
+| Cornell University | January 15, 2027 | Not Requested by Program Yet |
+| Cornell Tech | January 15, 2027 | Not Requested by Program Yet |
+| University of Pennsylvania | January 15, 2027 | Not Requested by Program Yet |
 
 ## What I Am Applying For and Why
 
